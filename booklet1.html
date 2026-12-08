@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let jam,waktu
+        let nama,nis,rombel,laptop,jaminan,status,alasan
+
+        jam = Number(prompt("jam peminjaman (8-15)"))
+        nama = prompt("nama:")
+        nis = prompt("nis:")
+        laptop = prompt("laptop yang ingin di pinjam")
+        jaminan = prompt("jaminan(kartu pelajar/bkp/tidak ada)")
+        waktu = jam;
+        if (waktu >= 8 && waktu < 15){
+            if (nama != "" && nis != "" && rombel!= "" && laptop != ""){
+                if (jaminan == "kartu pelajar" || jaminan == "bkp"){
+                    status = "disetujui";
+                    alasan = "jaminan di terima";
+                } else {
+                    status = "ditolak";
+                    alasan = "tidak ada jaminan";
+                }
+            } else {
+                status = "belum bisa di proses";
+                alasan = "data belum lengkap";
+            }
+
+        } else {
+            status = "tidak bisa meminjam";
+            alasan = "di luar jam oprasional";
+        }
+        alert("status: " + status)
+        alert("alasan: " + alasan)
+    </script>
+</body>
+</html>
